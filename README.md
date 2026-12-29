@@ -65,7 +65,7 @@ sudo apt install -y ros-jazzy-moveit ros-jazzy-ur ros-jazzy-ros-gz ros-jazzy-gz-
   ros-jazzy-tf2-tools ros-jazzy-rqt-image-view python3-colcon-common-extensions python3-vcstool
 
 mkdir -p ~/sorting_cell_ws/src && cd ~/sorting_cell_ws/src
-git clone https://github.com/<your-username>/<repo-name>.git .
+git clone https://github.com/AleeshaAPhilip/ur5e-sorting-cell.git .
 vcs import < sorting_cell.repos          # pymoveit2 + UR Gazebo simulation
 cd .. && rosdep install --from-paths src --ignore-src -r -y
 colcon build --symlink-install
